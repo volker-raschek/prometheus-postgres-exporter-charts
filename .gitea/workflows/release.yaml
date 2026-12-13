@@ -69,7 +69,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: volker-raschek/ah-annotations@00c8d25331570bd8f3408419e286916d8dcfb6c6 # v0.2.5
+      - uses: volker-raschek/ah-annotations@0dd9c9833f3e2d9474ccf9afaffe3ee238d62609 # v0.2.6
 
       - name: Extract meta information
         run: |
